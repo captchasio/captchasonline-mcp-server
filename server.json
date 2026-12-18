@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "http://mcp.captchas.online:8080/mcp"
+      "url": "http://mcp.captchas.online/mcp"
     }
   ]
 }
