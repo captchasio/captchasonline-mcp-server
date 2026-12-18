@@ -6,7 +6,7 @@ Tutorial and Usage Document: https://captchas.online/mcp
 {
   "mcpServers": {
     "captchasonline-mcp": {
-      "url": "http://mcp.captchas.online:8080/mcp"
+      "url": "http://mcp.captchas.online/mcp"
     }
   }
 }
